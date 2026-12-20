@@ -930,9 +930,9 @@
                 {title: isSimplifiedMode ? "简" : "繁", tool:"1"}, // 簡繁切換鍵
                 {title:"😊",tool:"2"}, // Emoji 1
                 {title:"☀",tool:"3"}, // Emoji 2
-                {title:"🌀",tool:"4"}, // Placeholder
                 {title:"⇄",tool:"5"}, // Editor
-                {title:"❎",tool:"9"} // Hide/Close (切回 QWERTY)
+                {title:"📖",tool:"4"}, // 開啟 3code.pdf
+            //  {title:"❎",tool:"9"} // Hide/Close (切回 QWERTY)
             ];
 
             const fragment = document.createDocumentFragment();
@@ -975,7 +975,7 @@
             } else if (tool === "3") {
                 overlay("emoji", 1);
             } else if (tool === "4") {
-                console.log('QR Code action triggered (Not implemented).');
+                window.open('../3code.pdf', '_blank', 'noopener,noreferrer');
             } else if (tool === "5") {
                 overlay("editor", 0);
             } else if (tool === "9") {
