@@ -1,7 +1,7 @@
 #三碼中文輸入法（次常用字版）
 #授權宣告：CC BY-NC-SA 4.0（免費分享、禁止商用）
 #作者：無書自通（改編）源自王堯世先生創作之象形王碼輸入法（收錄BIG5碼13060個漢字&Unicode碼29092個漢字）
-#版本：v.20261122.2
+#版本：v.20261220.2
 #網址：https://3code-type.github.io/
 #自建
 sc	ㄛ
@@ -21,6 +21,7 @@ lnl	～^_<～
 lxl	～>_<～
 qeq	@_@
 #emoji
+em	👍
 em	😊
 em	😄
 em	😂
@@ -29,7 +30,6 @@ em	😢
 em	😲
 em	🙏
 em	👌
-em	👍
 em	❤️
 em	😍
 em	😎
@@ -883,6 +883,7 @@ cs	§
 'hq	借
 'i	伍
 'i	仆
+'i.	仆
 'ia	似
 'io	佔
 'ir	偵
@@ -1172,6 +1173,7 @@ cs	§
 ,gl	蛇
 ,gl	詫
 ,gl	蜿
+,gm	膏
 ,gt	帝
 ,h'	謊
 ,ha	蟆
@@ -1220,6 +1222,7 @@ cs	§
 ,ko	蜘
 ,ko	誨
 ,kt	許
+,kx	效
 ,l	亡
 ,l	曳
 ,l'	贏
@@ -1245,6 +1248,7 @@ cs	§
 ,m'	贏
 ,m'	嬴
 ,m'	羸
+,m;	謂
 ,ma	訥
 ,mb	鄗
 ,me	蛆
@@ -1559,6 +1563,7 @@ cs	§
 /,x	皎
 /./	秘
 /.i	往
+/.j	術
 /.l	我
 /.q	稽
 /.u	嵇
@@ -1605,6 +1610,7 @@ cs	§
 /aw	忝
 /ay	徐
 /bt	帥
+/bt	阜
 /c	血
 /c'	旣
 /c'	兜
@@ -1681,6 +1687,7 @@ cs	§
 /io	釉
 /ir	順
 /iu	岳
+/ix	徵
 /j	手
 /j/	身
 /jd	躬
@@ -1708,6 +1715,7 @@ cs	§
 /lp	卽
 /lt	毽
 /lw	鴛
+/lx	役
 /m,	舟
 /m.	舟
 /ma	秧
@@ -1830,6 +1838,7 @@ cs	§
 /x	妥
 /x.	懲
 /xn	徑
+/xo	各
 /xt	稀
 /y	禾
 /y	朱
@@ -1853,6 +1862,7 @@ cs	§
 /yy	秣
 /yz	季
 /z	孚
+/z/	久
 /zc	艋
 /zl	乳
 ;'.	汍
@@ -1861,6 +1871,7 @@ cs	§
 ;'a	濮
 ;'c	溢
 ;'d	汾
+;'g	沈
 ;'i	准
 ;'i	淮
 ;'o	沿
@@ -1901,10 +1912,13 @@ cs	§
 ;,z	淳
 ;,z	濠
 ;.	沁
+;.'	演
 ;./	泌
 ;.;	泳
 ;.i	注
 ;.i	洲
+;.i	准
+;.i	淮
 ;.k	浪
 ;.t	準
 ;/	汐
@@ -1970,8 +1984,8 @@ cs	§
 ;di	濯
 ;dj	潯
 ;dk	漲
-;dl	池
 ;dl	泡
+;dl	池
 ;dl	氾
 ;dm	瀰
 ;do	溜
@@ -2326,10 +2340,12 @@ aec	麵
 aed	鈣
 aed	夸
 aei	鋞
+aej	拿
 aem	鎘
 aeo	鐳
 aeq	奭
 aes	套
+aex	鍛
 af/	瓠
 afc	鑪
 aft	鈽
@@ -2373,6 +2389,7 @@ all	餞
 alo	鎚
 alt	鍵
 alt	鏈
+alx	鍛
 am	脊
 am'	覦
 am.	愈
@@ -2475,6 +2492,7 @@ awm	銷
 awn	鏜
 awo	鐺
 awr	鎖
+awx	鍰
 ax.	釵
 axa	麩
 axm	餚
@@ -2786,6 +2804,7 @@ doy	架
 dq	旬
 dq'	免
 dq'	兔
+dq.	兔
 dql	色
 dqz	象
 dr	負
@@ -3071,6 +3090,7 @@ eot	禪
 eot	霹
 eov	豆
 eow	騾
+eox	破
 eoy	裸
 ep	印
 epk	碾
@@ -3152,6 +3172,7 @@ f'm	膺
 f'r	贗
 f'x	廢
 f'x	疫
+f'x	段
 f,;	瘀
 f,b	廓
 f,l	龐
@@ -3172,6 +3193,7 @@ f/w	原
 f/x	癥
 f/x	痿
 f/x	瘢
+f;x	疫
 fa	仄
 fa.	癒
 fa/	疹
@@ -3245,8 +3267,10 @@ fht	廝
 fhw	庶
 fhx	度
 fi	左
+fi	斤
 fi	斥
 fi'	兵
+fi.	斥
 fi/	爪
 fie	丘
 fil	疵
@@ -3269,6 +3293,7 @@ fll	庇
 fln	庭
 flq	昏
 flr	癲
+flx	疫
 fm	有
 fma	獻
 fmb	郁
@@ -3458,6 +3483,7 @@ gmm	窩
 gn'	冤
 gno	害
 gnr	竇
+go'	額
 goj	割
 gom	寓
 goo	宮
@@ -3883,6 +3909,7 @@ iiq	璿
 iir	順
 iiu	齒
 iiz	琴
+ikx	玫
 il/	此
 ile	此
 ile	些
@@ -4099,6 +4126,7 @@ jjo	哥
 jk'	攬
 jkl	拖
 jkw	撫
+jkx	撤
 jl	找
 jl	扎
 jl.	撼
@@ -4166,8 +4194,10 @@ jt;	抖
 jta	捷
 jtj	搏
 jtm	捕
+jto	哲
 jtt	擀
 jtx	技
+jtx	撤
 ju'	攪
 jui	摧
 jum	攜
@@ -4260,6 +4290,7 @@ kgo	管
 kh'	箕
 kh'	簧
 khi	罐
+khq	籍
 kht	舞
 khw	無
 khy	牒
@@ -4268,8 +4299,10 @@ kia	筮
 kio	笛
 kiy	築
 kjh	箝
+kjj	特
 kjo	籀
 kke	笮
+kko	答
 kl	乞
 kl	戕
 kl	气
@@ -4327,6 +4360,7 @@ kq'	筧
 kqh	算
 kqk	鼎
 kql	笆
+kqp	節
 kqs	篡
 kqw	纂
 kso	笞
@@ -4418,6 +4452,7 @@ lev	逗
 lex	威
 lf	戎
 lff	遞
+lfi	斷
 lfo	逅
 lfq	遁
 lft	近
@@ -4732,6 +4767,7 @@ n,x	鮫
 n,z	壕
 n.	志
 n..	志
+n/	久
 n/'	塊
 n/d	考
 n/d	塢
@@ -4882,6 +4918,7 @@ npx	圾
 npx	赧
 nq'	免
 nq'	兔
+nq.	兔
 nqa	堤
 nqb	都
 nqc	塭
@@ -5342,6 +5379,9 @@ pee	扉
 pej	尉
 pel	屍
 pen	屋
+pet	歸
+pfi	所
+pfi	所
 pft	所
 phk	展
 pir	顧
@@ -5572,6 +5612,7 @@ s,x	紋
 s,x	絞
 s,x	縷
 s.b	鄉
+s.l	絨
 s.p	卿
 s/.	總
 s/;	線
@@ -5653,8 +5694,8 @@ sll	能
 sll	紕
 slo	緘
 sls	繼
-slt	絨
 slt	縫
+slt	絨
 slw	熊
 sma	納
 sme	組
@@ -5663,7 +5704,7 @@ smo	綢
 smu	綱
 sn'	繞
 sn'	纔
-snl	絕
+snl	絶
 sno	結
 snq	緒
 snr	續
@@ -5756,6 +5797,7 @@ t,x	吏
 t,x	轍
 t.	下
 t.;	求
+t.j	博
 t/	丈
 t/a	軼
 t/m	轎
@@ -6930,6 +6972,7 @@ zzc	猛
 'fx	佊
 'fx	颰
 'fz	侟
+'g	冘
 'g'	伔
 'g'	俒
 'g'	傧
@@ -8543,6 +8586,7 @@ zzc	猛
 /'w	穛
 /'w	馦
 /'w	魐
+/'x	艭
 /'x	媻
 /'x	飖
 /'x	魃
@@ -8877,6 +8921,7 @@ zzc	猛
 /i	玍
 /i	彺
 /i/	徏
+/ib	佀
 /il	夞
 /il	皉
 /io	毡
@@ -8890,7 +8935,6 @@ zzc	猛
 /ir	頿
 /ix	敮
 /ix	敽
-/ix	艭
 /j	牜
 /j.	寽
 /j.	悡
@@ -10655,7 +10699,6 @@ ag'	鑧
 ag,	镩
 aga	锭
 aga	鑳
-agb	镕
 agb	舘
 agb	錧
 age	錝
@@ -12391,6 +12434,7 @@ eeb	邳
 eeb	郉
 eed	亏
 eed	鴊
+eed	戼
 eee	亖
 eee	裶
 eee	駓
@@ -12443,6 +12487,7 @@ eeo	袥
 eeo	褔
 eeo	礌
 eeo	驑
+eep	戼
 eeq	瓸
 eeq	皕
 eeq	袹
@@ -20021,6 +20066,7 @@ s.e	縆
 s.i	紸
 s.i	絒
 s.i	雝
+s.l	绒
 s/;	缐
 s/a	紩
 s/a	縘
@@ -20249,8 +20295,8 @@ slo	缒
 slo	縋
 slo	缱
 slo	繾
-slt	绒
 slt	缝
+slt	绒
 slt	縺
 slt	繨
 slw	熋
@@ -20279,7 +20325,6 @@ sn.	綕
 sna	欸
 snd	绉
 snl	绝
-snl	絶
 snl	繊
 snl	纎
 snm	綪
@@ -23358,6 +23403,7 @@ zel	狣
 zem	骊
 zem	獮
 zem	獳
+zep	戼
 zeq	骦
 zet	犴
 zet	豻
