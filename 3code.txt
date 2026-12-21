@@ -2,9 +2,9 @@ encode=UTF-8
 name=三碼中文輸入法
 #授權宣告：CC BY-NC-SA 4.0（免費分享、禁止商用）
 #作者：無書自通（改編）源自王堯世先生創作之象形王碼輸入法
-#版本：v.20261220.2
+#版本：v.20261222.1
 #網址：https://3code-type.github.io/
-ey=;',./abcdefghijklmnopqrstuvwxyz
+key=;',./abcdefghijklmnopqrstuvwxyz
 len=3
 commit=0 0 0
 match=1
