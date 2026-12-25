@@ -1,7 +1,7 @@
 #三碼中文輸入法（常用字版）
 #授權宣告：CC BY-NC-SA 4.0（免費分享、禁止商用）
 #作者：無書自通（改編）源自王堯世先生創作之象形王碼輸入法
-#版本：v.20261225.2
+#版本：v.20261226.1
 #網址：https://3code-type.github.io/
 #自建
 sc	ㄛ
@@ -6303,6 +6303,7 @@ yko	梅
 ykp	櫛
 ykt	杵
 yl	札
+yl/	鬱
 ylb	槌
 ylh	械
 yll	枇
@@ -6312,7 +6313,6 @@ ylo	槌
 ylq	楷
 ylw	紮
 ylw	槭
-ylx	鬱
 ymd	榻
 ymh	柵
 ymj	刺

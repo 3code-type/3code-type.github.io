@@ -5,7 +5,7 @@
 %ename 3code
 %cname 三碼輸入法
 %sname 三碼
-%version v.20261225.2
+%version v.20261226.1
 %selkey 1234567890
 %keyname begin
 '	〃
@@ -6525,6 +6525,7 @@ yko	梅
 ykp	櫛
 ykt	杵
 yl	札
+yl/	鬱
 ylb	槌
 ylh	械
 yll	枇
@@ -6534,7 +6535,6 @@ ylo	槌
 ylq	楷
 ylw	紮
 ylw	槭
-ylx	鬱
 ymd	榻
 ymh	柵
 ymj	刺
