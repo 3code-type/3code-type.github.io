@@ -1,8 +1,9 @@
 encode=UTF-8
 name=三碼中文輸入法
+#三碼中文輸入法《一字最多碼，取決按鍵字元，符號輸入容易，速度潛力無限。》
 #授權宣告：CC BY-NC-SA 4.0（免費分享、禁止商用）
 #作者：無書自通（改編）源自王堯世先生創作之象形王碼輸入法
-#版本：v.20261222.1
+#版本：v.20261225.2
 #網址：https://3code-type.github.io/
 key=;',./abcdefghijklmnopqrstuvwxyz
 len=3
@@ -549,6 +550,7 @@ cs §
 ''m 佾
 ''o 俗
 ''t 佩
+''x 雙
 ', 伸
 ', 仲
 ', 虺
@@ -1249,6 +1251,7 @@ cs §
 .,y 懍
 .,z 惇
 ..w 憔
+..x 雙
 ./ 必
 ./' 慨
 ./' 愧
@@ -1387,6 +1390,7 @@ cs §
 /,t 辭
 /,x 徹
 /,x 皎
+/.. 愁
 /./ 秘
 /.i 往
 /.j 術
@@ -1602,6 +1606,7 @@ cs §
 /qd 鳥
 /qd 梟
 /qd 裊
+/qe 自
 /qh 鼻
 /qi 皇
 /qj 得
@@ -2671,6 +2676,7 @@ e./ 祕
 e.i 駐
 e.l 武
 e.w 礁
+e.x 憂
 e/ 歹
 e/' 魂
 e/' 髡
@@ -2747,6 +2753,7 @@ ee 二
 ee 非
 ee' 元
 ee. 悲
+ee/ 非
 eea 祆
 eed 翡
 eed 鵡
@@ -2754,6 +2761,7 @@ eee 三
 eee 韭
 eee 霏
 eeh 研
+eei 非
 eej 硎
 eek 裴
 eel 麗
@@ -2882,6 +2890,7 @@ emm 硼
 emn 再
 emo 碉
 emo 裯
+emx 耍
 emx 霰
 en 社
 en' 驍
@@ -4250,6 +4259,7 @@ ld 成
 ld 也
 ld 切
 ld' 逸
+ld/ 切
 ld; 逮
 ldc 盛
 ldl 迆
@@ -4593,6 +4603,7 @@ n,x 鮫
 n,z 壕
 n. 志
 n.. 志
+n.l 城
 n/ 久
 n/' 塊
 n/d 考
@@ -5206,7 +5217,6 @@ pej 尉
 pel 屍
 pen 屋
 pet 歸
-pfi 所
 pfi 所
 pft 所
 phk 展
@@ -6313,6 +6323,7 @@ ylo 槌
 ylq 楷
 ylw 紮
 ylw 槭
+ylx 鬱
 ymd 榻
 ymh 柵
 ymj 刺
